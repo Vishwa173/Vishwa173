@@ -120,7 +120,8 @@ def render(u):
                   key=lambda d: d["date"])
     cur, best = streaks(days)
     last30 = days[-30:]
-    repos = u["repositories"]["nodes"]
+    # The profile repo itself (named after the user) is not a project, so leave it out.
+    repos = [r for r in u["repositories"]["nodes"] if r["name"].lower() != USER.lower()]
     stars = sum(r["stargazerCount"] for r in repos)
 
     nowdt = dt.datetime.now(dt.timezone.utc)
@@ -148,7 +149,7 @@ def render(u):
     o.append(f'<text x="{x0}" y="30" class="am" style="font-weight:700">github <tspan class="dm" style="font-weight:400">· live</tspan></text>')
     o.append(f'<circle cx="{x0+116}" cy="26" r="4" fill="#3FB950" class="blink"/>')
     lines = [
-        ("Tasks", f'<tspan class="wh">{u["repositories"]["totalCount"]}</tspan> repos, <tspan class="gr">{running}</tspan> running, <tspan class="am">{stars}★</tspan>'),
+        ("Tasks", f'<tspan class="wh">{len(repos)}</tspan> repos, <tspan class="gr">{running}</tspan> running, <tspan class="am">{stars}★</tspan>'),
         ("Mem", f'<tspan class="wh">{size(sum(code_bytes(r) for r in repos))}</tspan> of code across <tspan class="wh">{total_commits}</tspan> commits'),
         ("Load", f'<tspan class="wh">{cc["contributionCalendar"]["totalContributions"]}</tspan> contributions in the last year'),
         ("Uptime", f'<tspan class="wh">{cur}d</tspan> streak, <tspan class="wh">{best}d</tspan> best'),
