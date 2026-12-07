@@ -9,7 +9,6 @@ package main
 type Engineer struct {
 	Name      string
 	School    string
-	Club      string
 	Writes    []string
 	Building  string
 	Exploring []string
@@ -18,7 +17,6 @@ type Engineer struct {
 var vishwa = Engineer{
 	Name:      "Vishwa",
 	School:    "NIT Trichy · B.Tech CSE '28",
-	Club:      "Delta Force",
 	Writes:    []string{"Go", "Python", "TypeScript", "JavaScript", "Java"},
 	Building:  "Atlas: a replicated key-value store in Go",
 	Exploring: []string{"storage engines", "distributed systems", "information retrieval", "LLM agents"},
