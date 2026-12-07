@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="56" viewBox="0 0 860 56" role="img" aria-label="Process exited with code 0. Thanks for stopping by.">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 14px; fill: #8b949e; }
+    .blu { fill: #79c0ff; } .grn { fill: #3FB950; } .amb { fill: #F5A524; }
+    .cover { fill: #0d1117; transform: translateX(800px); animation: wipe 1.4s steps(50, end) .4s both; }
+    @keyframes wipe { from { transform: translateX(0); } to { transform: translateX(800px); } }
+    .cursor { animation: blink 1s steps(1) 2s infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="858" height="54" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="430" y="33" text-anchor="middle"><tspan class="grn">$</tspan> exit <tspan class="amb">·</tspan> [process exited with code <tspan class="blu">0</tspan>] <tspan class="amb">·</tspan> <tspan class="grn">thanks for stopping by</tspan><tspan class="grn cursor" dx="4">█</tspan></text>
+  <rect class="cover" x="40" y="14" width="790" height="28"/>
+</svg>

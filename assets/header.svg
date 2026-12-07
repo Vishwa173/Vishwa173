@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="288" viewBox="0 0 860 288" role="img" aria-label="Vishwa: CSE at NIT Trichy, Delta Force. Building Atlas, a key-value store in Go.">
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5A524"/>
+      <stop offset="1" stop-color="#3FB950"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .log  { font-size: 14px; fill: #c9d1d9; }
+    .dim  { fill: #6e7681; }
+    .amb  { fill: #F5A524; }
+    .grn  { fill: #3FB950; }
+    .blu  { fill: #79c0ff; }
+    .red  { fill: #ff7b72; }
+    .b    { font-weight: 700; }
+    /* The finished frame is the default, so viewers that can't animate still show everything. */
+    .cover { fill: #0d1117; transform: translateX(820px); animation: wipe .6s steps(24, end) both; }
+    @keyframes wipe { from { transform: translateX(0); } to { transform: translateX(820px); } }
+    .l1 { animation-delay: .3s; }
+    .l2 { animation-delay: .9s; }
+    .l3 { animation-delay: 1.6s; }
+    .l4 { animation-delay: 2.2s; }
+    .hero { animation: rise .8s ease-out 3.0s both; }
+    .sub  { animation: rise .8s ease-out 3.5s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .pulse { transform-origin: 812px 224px; animation: pulse 2s ease-out 3.0s infinite; opacity: 0; }
+    @keyframes pulse { 0% { opacity: .8; transform: scale(.4); } 100% { opacity: 0; transform: scale(2.2); } }
+  </style>
+
+  <!-- window -->
+  <rect x="1" y="1" width="858" height="286" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="40" width="858" height="247" fill="url(#grid)" opacity=".6"/>
+  <path d="M1 40H859" stroke="#30363d"/>
+  <circle cx="22" cy="20" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="20" r="6" fill="#febc2e"/>
+  <circle cx="62" cy="20" r="6" fill="#28c840"/>
+  <text x="430" y="25" text-anchor="middle" class="log dim" font-size="12">vishwa@nitt: ~</text>
+
+  <!-- session -->
+  <text x="24" y="72"  class="log"><tspan class="grn b">$</tspan> whoami</text>
+  <rect class="cover l1" x="20" y="57" width="820" height="21"/>
+
+  <text x="24" y="98"  class="log">vishwa <tspan class="dim">·</tspan> CSE @ NIT Trichy '28 <tspan class="dim">·</tspan> dev @ <tspan class="amb">Delta Force</tspan></text>
+  <rect class="cover l2" x="20" y="83" width="820" height="21"/>
+
+  <text x="24" y="124" class="log"><tspan class="grn b">$</tspan> uptime</text>
+  <rect class="cover l3" x="20" y="109" width="820" height="21"/>
+
+  <text x="24" y="150" class="log">up since 2024 <tspan class="dim">·</tspan> load average: <tspan class="amb">3</tspan> side projects, <tspan class="amb">2</tspan> deadlines, <tspan class="red">0</tspan> hours of sleep</text>
+  <rect class="cover l4" x="20" y="135" width="820" height="21"/>
+
+  <!-- hero -->
+  <path class="sub" d="M24 176H836" stroke="#21262d"/>
+  <text x="24" y="232" class="hero b" font-size="46" fill="url(#name)">Vishwa<tspan class="cursor" fill="#3FB950" dx="6">█</tspan></text>
+  <text x="24" y="264" class="log sub dim">backend <tspan class="amb">·</tspan> systems <tspan class="amb">·</tspan> storage engines <tspan class="amb">·</tspan> retrieval <tspan class="amb">·</tspan> realtime web</text>
+
+  <!-- online beacon -->
+  <circle class="pulse" cx="812" cy="224" r="14" fill="none" stroke="#3FB950" stroke-width="2"/>
+  <circle class="hero" cx="812" cy="224" r="6" fill="#3FB950"/>
+  <text class="sub" x="796" y="228" text-anchor="end" font-size="12" fill="#3FB950">online</text>
+</svg>
