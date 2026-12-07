@@ -20,7 +20,7 @@ var vishwa = Engineer{
 	School:    "NIT Trichy · B.Tech CSE '28",
 	Club:      "Delta Force",
 	Writes:    []string{"Go", "Python", "TypeScript", "JavaScript", "Java"},
-	Building:  "Atlas: a key-value store in Go, starting with the storage engine",
+	Building:  "Atlas: a replicated key-value store in Go",
 	Exploring: []string{"storage engines", "distributed systems", "information retrieval", "LLM agents"},
 }
 
@@ -37,7 +37,7 @@ func (e Engineer) Status() string { return "shipping" }
 
 | project | what it does | stack |
 |---|---|---|
-| [**Atlas**](https://github.com/Vishwa173/Atlas) | Key-value store built from the disk up. Done: write-ahead log with torn-write recovery. Next: memtable, SSTables, compaction | `Go` |
+| [**Atlas**](https://github.com/Vishwa173/Atlas) | Replicated, linearizable key-value store: Raft consensus, an LSM-tree storage engine with a checksummed write-ahead log, and a gRPC API | `Go` `gRPC` |
 | [**Multi-Threaded Downloader**](https://github.com/Vishwa173/Multi-Threaded-File-Downloader) | Segmented downloads with adaptive chunk scheduling, worker pools, resumable checkpoints and SHA-256 verification | `Go` |
 | [**Hybrid Search Engine**](https://github.com/Vishwa173/Enterprise-SearchEngine) | Dense (FAISS) + sparse (BM25) retrieval fused with RRF, reranked by a CrossEncoder | `Python` `FAISS` |
 | [**Timetable Generator**](https://github.com/Vishwa173/20-127-003-111) | Conflict-free university timetables and room assignment using graph colouring | `JavaScript` |
