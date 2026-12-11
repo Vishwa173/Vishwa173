@@ -12,41 +12,41 @@
 <rect x="1" y="1" width="858" height="328" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="30" class="am" style="font-weight:700">github <tspan class="dm" style="font-weight:400">· live</tspan></text>
 <circle cx="140" cy="26" r="4" fill="#3FB950" class="blink"/>
-<text x="24" y="54"><tspan class="cy">Tasks:</tspan> <tspan class="wh">12</tspan> repos, <tspan class="gr">1</tspan> running, <tspan class="am">3★</tspan></text>
-<text x="24" y="74"><tspan class="cy">Mem:</tspan> <tspan class="wh">932.5K</tspan> of code across <tspan class="wh">81</tspan> commits</text>
-<text x="24" y="94"><tspan class="cy">Load:</tspan> <tspan class="wh">60</tspan> contributions in the last year</text>
-<text x="24" y="114"><tspan class="cy">Uptime:</tspan> <tspan class="wh">4d</tspan> streak, <tspan class="wh">5d</tspan> best</text>
+<text x="24" y="54"><tspan class="cy">Tasks:</tspan> <tspan class="wh">13</tspan> repos, <tspan class="gr">2</tspan> running, <tspan class="am">3★</tspan></text>
+<text x="24" y="74"><tspan class="cy">Mem:</tspan> <tspan class="wh">1.1M</tspan> of code across <tspan class="wh">84</tspan> commits</text>
+<text x="24" y="94"><tspan class="cy">Load:</tspan> <tspan class="wh">64</tspan> contributions in the last year</text>
+<text x="24" y="114"><tspan class="cy">Uptime:</tspan> <tspan class="wh">5d</tspan> streak, <tspan class="wh">5d</tspan> best</text>
 <text x="470" y="30" class="am" style="font-weight:700">activity <tspan class="dm" style="font-weight:400">· last 30 days</tspan></text>
-<rect class="up" style="animation-delay:0.30s" x="470.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-11: 0</title></rect>
-<rect class="up" style="animation-delay:0.32s" x="482.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-12: 0</title></rect>
-<rect class="up" style="animation-delay:0.34s" x="494.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-13: 0</title></rect>
-<rect class="up" style="animation-delay:0.36s" x="506.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-14: 0</title></rect>
-<rect class="up" style="animation-delay:0.38s" x="518.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-15: 0</title></rect>
-<rect class="up" style="animation-delay:0.40s" x="531.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-16: 0</title></rect>
-<rect class="up" style="animation-delay:0.42s" x="543.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-17: 0</title></rect>
-<rect class="up" style="animation-delay:0.44s" x="555.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-18: 0</title></rect>
-<rect class="up" style="animation-delay:0.46s" x="567.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-19: 0</title></rect>
-<rect class="up" style="animation-delay:0.48s" x="579.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-20: 0</title></rect>
-<rect class="up" style="animation-delay:0.50s" x="592.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-21: 0</title></rect>
-<rect class="up" style="animation-delay:0.52s" x="604.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-22: 0</title></rect>
-<rect class="up" style="animation-delay:0.54s" x="616.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-23: 0</title></rect>
-<rect class="up" style="animation-delay:0.56s" x="628.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-24: 0</title></rect>
-<rect class="up" style="animation-delay:0.58s" x="640.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-25: 0</title></rect>
-<rect class="up" style="animation-delay:0.60s" x="653.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-26: 0</title></rect>
-<rect class="up" style="animation-delay:0.62s" x="665.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-27: 0</title></rect>
-<rect class="up" style="animation-delay:0.64s" x="677.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-28: 0</title></rect>
-<rect class="up" style="animation-delay:0.66s" x="689.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-29: 0</title></rect>
-<rect class="up" style="animation-delay:0.68s" x="701.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-30: 0</title></rect>
-<rect class="up" style="animation-delay:0.70s" x="714.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-01: 0</title></rect>
-<rect class="up" style="animation-delay:0.72s" x="726.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-02: 0</title></rect>
-<rect class="up" style="animation-delay:0.74s" x="738.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-03: 0</title></rect>
-<rect class="up" style="animation-delay:0.76s" x="750.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-04: 0</title></rect>
-<rect class="up" style="animation-delay:0.78s" x="762.8" y="97.2" width="10.2" height="14.8" rx="1" fill="#3FB950"><title>2026-12-05: 3</title></rect>
-<rect class="up" style="animation-delay:0.80s" x="775.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-06: 0</title></rect>
-<rect class="up" style="animation-delay:0.82s" x="787.2" y="48.0" width="10.2" height="64.0" rx="1" fill="#3FB950"><title>2026-12-07: 13</title></rect>
-<rect class="up" style="animation-delay:0.84s" x="799.4" y="102.2" width="10.2" height="9.8" rx="1" fill="#3FB950"><title>2026-12-08: 2</title></rect>
-<rect class="up" style="animation-delay:0.86s" x="811.6" y="82.5" width="10.2" height="29.5" rx="1" fill="#3FB950"><title>2026-12-09: 6</title></rect>
-<rect class="up" style="animation-delay:0.88s" x="823.8" y="102.2" width="10.2" height="9.8" rx="1" fill="#3FB950"><title>2026-12-10: 2</title></rect>
+<rect class="up" style="animation-delay:0.30s" x="470.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-12: 0</title></rect>
+<rect class="up" style="animation-delay:0.32s" x="482.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-13: 0</title></rect>
+<rect class="up" style="animation-delay:0.34s" x="494.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-14: 0</title></rect>
+<rect class="up" style="animation-delay:0.36s" x="506.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-15: 0</title></rect>
+<rect class="up" style="animation-delay:0.38s" x="518.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-16: 0</title></rect>
+<rect class="up" style="animation-delay:0.40s" x="531.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-17: 0</title></rect>
+<rect class="up" style="animation-delay:0.42s" x="543.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-18: 0</title></rect>
+<rect class="up" style="animation-delay:0.44s" x="555.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-19: 0</title></rect>
+<rect class="up" style="animation-delay:0.46s" x="567.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-20: 0</title></rect>
+<rect class="up" style="animation-delay:0.48s" x="579.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-21: 0</title></rect>
+<rect class="up" style="animation-delay:0.50s" x="592.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-22: 0</title></rect>
+<rect class="up" style="animation-delay:0.52s" x="604.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-23: 0</title></rect>
+<rect class="up" style="animation-delay:0.54s" x="616.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-24: 0</title></rect>
+<rect class="up" style="animation-delay:0.56s" x="628.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-25: 0</title></rect>
+<rect class="up" style="animation-delay:0.58s" x="640.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-26: 0</title></rect>
+<rect class="up" style="animation-delay:0.60s" x="653.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-27: 0</title></rect>
+<rect class="up" style="animation-delay:0.62s" x="665.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-28: 0</title></rect>
+<rect class="up" style="animation-delay:0.64s" x="677.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-29: 0</title></rect>
+<rect class="up" style="animation-delay:0.66s" x="689.6" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-11-30: 0</title></rect>
+<rect class="up" style="animation-delay:0.68s" x="701.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-01: 0</title></rect>
+<rect class="up" style="animation-delay:0.70s" x="714.0" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-02: 0</title></rect>
+<rect class="up" style="animation-delay:0.72s" x="726.2" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-03: 0</title></rect>
+<rect class="up" style="animation-delay:0.74s" x="738.4" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-04: 0</title></rect>
+<rect class="up" style="animation-delay:0.76s" x="750.6" y="97.2" width="10.2" height="14.8" rx="1" fill="#3FB950"><title>2026-12-05: 3</title></rect>
+<rect class="up" style="animation-delay:0.78s" x="762.8" y="110.0" width="10.2" height="2.0" rx="1" fill="#21262d"><title>2026-12-06: 0</title></rect>
+<rect class="up" style="animation-delay:0.80s" x="775.0" y="48.0" width="10.2" height="64.0" rx="1" fill="#3FB950"><title>2026-12-07: 13</title></rect>
+<rect class="up" style="animation-delay:0.82s" x="787.2" y="102.2" width="10.2" height="9.8" rx="1" fill="#3FB950"><title>2026-12-08: 2</title></rect>
+<rect class="up" style="animation-delay:0.84s" x="799.4" y="82.5" width="10.2" height="29.5" rx="1" fill="#3FB950"><title>2026-12-09: 6</title></rect>
+<rect class="up" style="animation-delay:0.86s" x="811.6" y="87.4" width="10.2" height="24.6" rx="1" fill="#3FB950"><title>2026-12-10: 5</title></rect>
+<rect class="up" style="animation-delay:0.88s" x="823.8" y="107.1" width="10.2" height="4.9" rx="1" fill="#3FB950"><title>2026-12-11: 1</title></rect>
 <rect x="12" y="132" width="836" height="19" fill="#3FB950"/>
 <text x="64" y="146" text-anchor="end" style="fill:#0d1117;font-weight:700">PID</text>
 <text x="80" y="146" text-anchor="start" style="fill:#0d1117;font-weight:700">USER</text>
@@ -62,64 +62,64 @@
 <text x="158" y="168" class="gr" style="font-weight:700">R</text>
 <circle cx="188" cy="164" r="4" fill="#00ADD8"/>
 <text x="198" y="168" style="fill:#e6edf3">go</text>
-<text x="330" y="168" text-anchor="end" class="wh">242.7K</text>
+<text x="330" y="168" text-anchor="end" class="wh">274.0K</text>
 <text x="390" y="168" text-anchor="end" class="am">0</text>
-<text x="470" y="168" text-anchor="end" style="fill:#e6edf3">3h</text>
+<text x="470" y="168" text-anchor="end" style="fill:#e6edf3">4h</text>
 <text x="500" y="168" class="wh">./atlas</text>
-<text x="64" y="188" text-anchor="end" >77958</text>
+<text x="64" y="188" text-anchor="end" >72514</text>
 <text x="80" y="188" >vishwa</text>
-<text x="158" y="188" class="dm" style="font-weight:700">S</text>
+<text x="158" y="188" class="gr" style="font-weight:700">R</text>
 <circle cx="188" cy="184" r="4" fill="#3178c6"/>
 <text x="198" y="188" >ts</text>
-<text x="330" y="188" text-anchor="end" class="wh">237.0K</text>
+<text x="330" y="188" text-anchor="end" class="wh">182.6K</text>
 <text x="390" y="188" text-anchor="end" class="am">0</text>
-<text x="470" y="188" text-anchor="end" >2mo</text>
-<text x="500" y="188" class="cy">./campus-flow</text>
-<text x="64" y="208" text-anchor="end" >60237</text>
+<text x="470" y="188" text-anchor="end" >21h</text>
+<text x="500" y="188" class="cy">./vishwa173.github.io</text>
+<text x="64" y="208" text-anchor="end" >77958</text>
 <text x="80" y="208" >vishwa</text>
 <text x="158" y="208" class="dm" style="font-weight:700">S</text>
-<circle cx="188" cy="204" r="4" fill="#f1e05a"/>
-<text x="198" y="208" >js</text>
-<text x="330" y="208" text-anchor="end" class="wh">150.7K</text>
-<text x="390" y="208" text-anchor="end" class="am">1</text>
-<text x="470" y="208" text-anchor="end" >4mo</text>
-<text x="500" y="208" class="cy">./universal-ticket-booking-system</text>
-<text x="64" y="228" text-anchor="end" >70784</text>
+<circle cx="188" cy="204" r="4" fill="#3178c6"/>
+<text x="198" y="208" >ts</text>
+<text x="330" y="208" text-anchor="end" class="wh">237.0K</text>
+<text x="390" y="208" text-anchor="end" class="am">0</text>
+<text x="470" y="208" text-anchor="end" >2mo</text>
+<text x="500" y="208" class="cy">./campus-flow</text>
+<text x="64" y="228" text-anchor="end" >60237</text>
 <text x="80" y="228" >vishwa</text>
 <text x="158" y="228" class="dm" style="font-weight:700">S</text>
-<circle cx="188" cy="224" r="4" fill="#00ADD8"/>
-<text x="198" y="228" >go</text>
-<text x="330" y="228" text-anchor="end" class="wh">17.3K</text>
-<text x="390" y="228" text-anchor="end" class="am">0</text>
-<text x="470" y="228" text-anchor="end" >6mo</text>
-<text x="500" y="228" class="cy">./multi-threaded-file-downloader</text>
-<text x="64" y="248" text-anchor="end" >23596</text>
+<circle cx="188" cy="224" r="4" fill="#f1e05a"/>
+<text x="198" y="228" >js</text>
+<text x="330" y="228" text-anchor="end" class="wh">150.7K</text>
+<text x="390" y="228" text-anchor="end" class="am">1</text>
+<text x="470" y="228" text-anchor="end" >4mo</text>
+<text x="500" y="228" class="cy">./universal-ticket-booking-system</text>
+<text x="64" y="248" text-anchor="end" >70784</text>
 <text x="80" y="248" >vishwa</text>
 <text x="158" y="248" class="dm" style="font-weight:700">S</text>
-<circle cx="188" cy="244" r="4" fill="#3572A5"/>
-<text x="198" y="248" >python</text>
-<text x="330" y="248" text-anchor="end" class="wh">12.6K</text>
+<circle cx="188" cy="244" r="4" fill="#00ADD8"/>
+<text x="198" y="248" >go</text>
+<text x="330" y="248" text-anchor="end" class="wh">17.3K</text>
 <text x="390" y="248" text-anchor="end" class="am">0</text>
 <text x="470" y="248" text-anchor="end" >6mo</text>
-<text x="500" y="248" class="cy">./enterprise-searchengine</text>
-<text x="64" y="268" text-anchor="end" >91956</text>
+<text x="500" y="248" class="cy">./multi-threaded-file-downloader</text>
+<text x="64" y="268" text-anchor="end" >23596</text>
 <text x="80" y="268" >vishwa</text>
 <text x="158" y="268" class="dm" style="font-weight:700">S</text>
-<circle cx="188" cy="264" r="4" fill="#f1e05a"/>
-<text x="198" y="268" >js</text>
-<text x="330" y="268" text-anchor="end" class="wh">25.6K</text>
+<circle cx="188" cy="264" r="4" fill="#3572A5"/>
+<text x="198" y="268" >python</text>
+<text x="330" y="268" text-anchor="end" class="wh">12.6K</text>
 <text x="390" y="268" text-anchor="end" class="am">0</text>
-<text x="470" y="268" text-anchor="end" >1y</text>
-<text x="500" y="268" class="cy">./20-127-003-111</text>
-<text x="64" y="288" text-anchor="end" >74525</text>
+<text x="470" y="268" text-anchor="end" >7mo</text>
+<text x="500" y="268" class="cy">./enterprise-searchengine</text>
+<text x="64" y="288" text-anchor="end" >91956</text>
 <text x="80" y="288" >vishwa</text>
 <text x="158" y="288" class="dm" style="font-weight:700">S</text>
 <circle cx="188" cy="284" r="4" fill="#f1e05a"/>
 <text x="198" y="288" >js</text>
-<text x="330" y="288" text-anchor="end" class="wh">6.7K</text>
+<text x="330" y="288" text-anchor="end" class="wh">25.6K</text>
 <text x="390" y="288" text-anchor="end" class="am">0</text>
 <text x="470" y="288" text-anchor="end" >1y</text>
-<text x="500" y="288" class="cy">./agar.io</text>
+<text x="500" y="288" class="cy">./20-127-003-111</text>
 <text x="24" y="314" class="wh">F1</text>
 <rect x="42" y="302" width="40" height="16" fill="#1f6f78"/>
 <text x="46" y="314" style="fill:#0d1117;font-weight:700">Help</text>
@@ -135,5 +135,5 @@
 <text x="320" y="314" class="wh">F10</text>
 <rect x="346" y="302" width="40" height="16" fill="#1f6f78"/>
 <text x="350" y="314" style="fill:#0d1117;font-weight:700">Quit</text>
-<text x="836" y="314" text-anchor="end" class="dm">synced 2026-12-10 14:34 UTC</text>
+<text x="836" y="314" text-anchor="end" class="dm">synced 2026-12-11 15:20 UTC</text>
 </svg>
