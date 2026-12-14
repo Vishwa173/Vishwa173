@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="$ whoami → vishwa · CSE @ NIT Trichy '28 · dev @ Delta Force. Building atlas: a key-value store in Go, starting from the disk up." />
+  <img src="assets/header.svg" width="100%" alt="$ whoami → vishwa · CSE @ NIT Trichy '28 · dev @ Delta Force. Building Faultline: an AI agent that diagnoses Linux failures, plus a benchmark and a small model trained to fix them." />
 </p>
 
 ```go
@@ -17,7 +17,7 @@ var vishwa = Engineer{
 	Name:      "Vishwa",
 	School:    "NIT Trichy · B.Tech CSE '28",
 	Writes:    []string{"Go", "Python", "TypeScript", "JavaScript", "Java"},
-	Exploring: []string{"storage engines", "distributed systems", "information retrieval", "LLM agents"},
+	Exploring: []string{"LLM agents", "agent evals", "RL post-training", "distributed systems"},
 }
 
 func (e Engineer) Status() string { return "shipping" }
@@ -29,13 +29,19 @@ func (e Engineer) Status() string { return "shipping" }
   <img src="assets/stats.svg" width="100%" alt="Live GitHub stats in an htop-style card, rebuilt daily by a GitHub Action" />
 </p>
 
+### `$ ls ~/projects/ai`
+
+| project | what it does | stack |
+|---|---|---|
+| [**Faultline**](https://github.com/Vishwa173/Faultline) | AI agent that diagnoses broken Linux systems with sandboxed, read-only tools; a benchmark of generated faults graded by the system's own health checks; and Qwen3.5-4B trained on it with SFT and GRPO | `Python` `Podman` `TRL` |
+| [**Hybrid Search Engine**](https://github.com/Vishwa173/Enterprise-SearchEngine) | Dense (FAISS) + sparse (BM25) retrieval fused with RRF, reranked by a CrossEncoder | `Python` `FAISS` |
+
 ### `$ ls ~/projects/systems`
 
 | project | what it does | stack |
 |---|---|---|
 | [**Atlas**](https://github.com/Vishwa173/Atlas) | Replicated, linearizable key-value store: Raft consensus, an LSM-tree storage engine with a checksummed write-ahead log, and a gRPC API | `Go` `gRPC` |
 | [**Multi-Threaded Downloader**](https://github.com/Vishwa173/Multi-Threaded-File-Downloader) | Segmented downloads with adaptive chunk scheduling, worker pools, resumable checkpoints and SHA-256 verification | `Go` |
-| [**Hybrid Search Engine**](https://github.com/Vishwa173/Enterprise-SearchEngine) | Dense (FAISS) + sparse (BM25) retrieval fused with RRF, reranked by a CrossEncoder | `Python` `FAISS` |
 | [**Timetable Generator**](https://github.com/Vishwa173/20-127-003-111) | Conflict-free university timetables and room assignment using graph colouring | `JavaScript` |
 
 ### `$ ls ~/projects/fullstack`
@@ -67,7 +73,8 @@ Contributions to [Delta Force](https://github.com/delta), NIT Trichy's dev club:
 | `// languages` | <img src="https://skillicons.dev/icons?i=go,python,java,ts,js,bash" height="40" alt="Go, Python, Java, TypeScript, JavaScript, Bash" /> |
 | `// backend & web` | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,react,tailwind,vite" height="40" alt="Node.js, Express, Spring, React, Tailwind, Vite" /> |
 | `// data` | <img src="https://skillicons.dev/icons?i=postgres,mysql,elasticsearch" height="40" alt="PostgreSQL, MySQL, Elasticsearch" /> |
-| `// infra` | <img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions" height="40" alt="Docker, Linux, Git, GitHub Actions" /> |
+| `// ml` | <img src="assets/icons/ml.svg" height="40" alt="PyTorch, Hugging Face (Transformers, TRL, PEFT), vLLM, Ollama" /> |
+| `// infra` | <img src="assets/icons/infra.svg" height="40" alt="Docker, Linux, Git, GitHub Actions, Podman" /> |
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="$ exit · process exited with code 0 · thanks for stopping by" />
