@@ -40,7 +40,7 @@ func (e Engineer) Status() string { return "shipping" }
 
 | project | what it does | stack |
 |---|---|---|
-| [**Stillsuit**](https://github.com/Vishwa173/stillsuit) <sub>🚧 in progress</sub> | Catches hijacked npm and PyPI releases (Shai-Hulud-style worms) by running each new version next to its previous ones in an isolated KVM + Podman lab with honeytoken credentials, tracing exec, file and network syscalls with eBPF and diffing the behaviour | `Go` `eBPF` `Podman` |
+| [**Stillsuit**](https://github.com/Vishwa173/stillsuit) | Catches hijacked npm and PyPI releases (Shai-Hulud-style worms) by running each new version next to its previous ones in an isolated KVM + Podman lab with honeytoken credentials, tracing exec, file and network syscalls with eBPF and diffing the behaviour | `Go` `eBPF` `Podman` |
 
 ### `$ ls ~/projects/systems`
 
