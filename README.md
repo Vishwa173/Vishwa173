@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="$ whoami → vishwa · CSE @ NIT Trichy '28 · dev @ Delta Force. Building Faultline: an AI agent that diagnoses Linux failures, plus a benchmark and a small model trained to fix them." />
+  <img src="assets/header.svg" width="100%" alt="$ whoami → vishwa · CSE @ NIT Trichy '28 · dev @ Delta Force. Building Faultline: an AI agent that diagnoses Linux failures, plus a benchmark and a small model trained to fix them. Also building Stillsuit: an eBPF sandbox that catches hijacked npm and PyPI releases." />
 </p>
 
 ```go
@@ -17,7 +17,7 @@ var vishwa = Engineer{
 	Name:      "Vishwa",
 	School:    "NIT Trichy · B.Tech CSE '28",
 	Writes:    []string{"Go", "Python", "TypeScript", "JavaScript", "Java"},
-	Exploring: []string{"LLM agents", "agent evals", "RL post-training", "distributed systems"},
+	Exploring: []string{"LLM agents", "agent evals", "RL post-training", "distributed systems", "eBPF", "supply-chain security"},
 }
 
 func (e Engineer) Status() string { return "shipping" }
@@ -35,6 +35,12 @@ func (e Engineer) Status() string { return "shipping" }
 |---|---|---|
 | [**Faultline**](https://github.com/Vishwa173/Faultline) | AI agent that diagnoses broken Linux systems with sandboxed, read-only tools; a benchmark of generated faults graded by the system's own health checks; and Qwen3.5-4B trained on it with SFT and GRPO | `Python` `Podman` `TRL` |
 | [**Hybrid Search Engine**](https://github.com/Vishwa173/Enterprise-SearchEngine) | Dense (FAISS) + sparse (BM25) retrieval fused with RRF, reranked by a CrossEncoder | `Python` `FAISS` |
+
+### `$ ls ~/projects/security`
+
+| project | what it does | stack |
+|---|---|---|
+| [**Stillsuit**](https://github.com/Vishwa173/stillsuit) <sub>🚧 in progress</sub> | Catches hijacked npm and PyPI releases (Shai-Hulud-style worms) by running each new version next to its previous ones in an isolated KVM + Podman lab with honeytoken credentials, tracing exec, file and network syscalls with eBPF and diffing the behaviour | `Go` `eBPF` `Podman` |
 
 ### `$ ls ~/projects/systems`
 
