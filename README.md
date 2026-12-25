@@ -16,7 +16,7 @@ type Engineer struct {
 var vishwa = Engineer{
 	Name:      "Vishwa",
 	School:    "NIT Trichy · B.Tech CSE '28",
-	Writes:    []string{"Go", "Python", "TypeScript", "JavaScript", "Java"},
+	Writes:    []string{"Go", "Python", "C++", "C", "TypeScript", "JavaScript", "Java"},
 	Exploring: []string{"LLM agents", "agent evals", "RL post-training", "distributed systems", "eBPF", "supply-chain security"},
 }
 
@@ -71,11 +71,12 @@ Contributions to [Delta Force](https://github.com/delta), NIT Trichy's dev club:
 
 | | |
 |---|---|
-| `// languages` | <img src="https://skillicons.dev/icons?i=go,python,java,ts,js,bash" height="40" alt="Go, Python, Java, TypeScript, JavaScript, Bash" /> |
+| `// languages` | <img src="https://skillicons.dev/icons?i=go,python,cpp,c,java,ts,js,bash" height="40" alt="Go, Python, C++, C, Java, TypeScript, JavaScript, Bash" /> |
 | `// backend & web` | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,react,tailwind,vite" height="40" alt="Node.js, Express, Spring, React, Tailwind, Vite" /> |
 | `// data` | <img src="https://skillicons.dev/icons?i=postgres,mysql,elasticsearch" height="40" alt="PostgreSQL, MySQL, Elasticsearch" /> |
 | `// ml` | <img src="assets/icons/ml.svg" height="40" alt="PyTorch, Hugging Face (Transformers, TRL, PEFT), vLLM, Ollama" /> |
 | `// infra` | <img src="assets/icons/infra.svg" height="40" alt="Docker, Linux, Git, GitHub Actions, Podman" /> |
+| `// security` | <img src="assets/icons/security.svg" height="40" alt="eBPF, QEMU/KVM, libvirt, nftables" /> |
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="$ exit · process exited with code 0 · thanks for stopping by" />
