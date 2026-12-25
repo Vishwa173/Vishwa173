@@ -48,7 +48,7 @@ func (e Engineer) Status() string { return "shipping" }
 |---|---|---|
 | [**Atlas**](https://github.com/Vishwa173/Atlas) | Replicated, linearizable key-value store: Raft consensus, an LSM-tree storage engine with a checksummed write-ahead log, and a gRPC API | `Go` `gRPC` |
 | [**Multi-Threaded Downloader**](https://github.com/Vishwa173/Multi-Threaded-File-Downloader) | Segmented downloads with adaptive chunk scheduling, worker pools, resumable checkpoints and SHA-256 verification | `Go` |
-| [**Timetable Generator**](https://github.com/Vishwa173/20-127-003-111) | Conflict-free university timetables and room assignment using graph colouring | `JavaScript` |
+| [**Timetable Generator**](https://github.com/Vishwa173/timetable-generator) | Conflict-free university timetables and room assignment using graph colouring | `JavaScript` |
 
 ### `$ ls ~/projects/fullstack`
 
@@ -56,17 +56,12 @@ func (e Engineer) Status() string { return "shipping" }
 |---|---|---|
 | [**CampusFlow**](https://github.com/Vishwa173/Campus-Flow) | Campus event discovery with Google OAuth, JWT and Elasticsearch-backed search | `Spring Boot` `React` `MySQL` |
 | [**Universal Ticket Booking**](https://github.com/Vishwa173/Universal-Ticket-Booking-System) | Movie, concert and rail booking with real-time seat locking over WebSockets and Razorpay payments | `Node` `React` `PostgreSQL` |
-| [**Meet Clone**](https://github.com/Vishwa173/GmeetClone) | Video meeting rooms over WebRTC, with Socket.IO signalling | `React` `WebRTC` `Socket.IO` |
-| [**Collaborative Whiteboard**](https://github.com/Vishwa173/CollaborativeWhiteBoard) | Shared canvas that syncs strokes live between users | `Socket.IO` `Express` |
-| [**agar.io**](https://github.com/Vishwa173/agar.io) | Multiplayer blob-eating game with a realtime game server | `React` `Socket.IO` `Express` |
 
-### `$ ls ~/projects/games` <sub>· all playable in the browser</sub>
+<sub>also: realtime apps over WebRTC and Socket.IO: <a href="https://github.com/Vishwa173/GmeetClone">Meet Clone</a> · <a href="https://github.com/Vishwa173/CollaborativeWhiteBoard">Collaborative Whiteboard</a> · <a href="https://github.com/Vishwa173/agar.io">agar.io</a></sub>
 
-| game | what it is |
-|---|---|
-| [**Cyberscape**](https://github.com/Vishwa173/Cyberscape) · [▶ play](https://vishwa173.github.io/Cyberscape/) | Top-down stealth game in a procedurally generated cyber-city: dodge surveillance towers, decrypt data shards |
-| [**Titan's Circuit**](https://github.com/Vishwa173/Titans-Circuit) · [▶ play](https://vishwa173.github.io/Titans-Circuit/home/) | Two-player strategy on three hexagonal rings, with timers, power-ups and a bot opponent |
-| [**Tic-Tac-Toe Bot**](https://github.com/Vishwa173/Tic-Tac-Toe-Bot) · [▶ play](https://vishwa173.github.io/Tic-Tac-Toe-Bot/) | A minimax bot you can't beat |
+### `$ ls ~/projects/games` <sub>· playable in the browser</sub>
+
+[**Cyberscape**](https://github.com/Vishwa173/Cyberscape) ([▶ play](https://vishwa173.github.io/Cyberscape/)), a procedurally generated stealth game · [**Titan's Circuit**](https://github.com/Vishwa173/Titans-Circuit) ([▶ play](https://vishwa173.github.io/Titans-Circuit/home/)), hex-ring strategy with a bot opponent · [**Tic-Tac-Toe Bot**](https://github.com/Vishwa173/Tic-Tac-Toe-Bot) ([▶ play](https://vishwa173.github.io/Tic-Tac-Toe-Bot/)), an unbeatable minimax bot
 
 ### `$ git log --author=vishwa @delta`
 
