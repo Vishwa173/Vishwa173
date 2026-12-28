@@ -17,7 +17,7 @@ var vishwa = Engineer{
 	Name:      "Vishwa",
 	School:    "NIT Trichy · B.Tech CSE '28",
 	Writes:    []string{"Go", "Python", "C++", "C", "TypeScript", "JavaScript", "Java"},
-	Exploring: []string{"LLM agents", "agent evals", "RL post-training", "distributed systems", "eBPF", "supply-chain security"},
+	Exploring: []string{"LLM agents", "RL post-training", "distributed systems", "eBPF", "supply-chain security"},
 }
 
 func (e Engineer) Status() string { return "shipping" }
