@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="$ whoami → vishwa · CSE @ NIT Trichy '28 · dev @ Delta Force. Building Faultline: an AI agent that diagnoses Linux failures, plus a benchmark and a small model trained to fix them. Also building Stillsuit: an eBPF sandbox that catches hijacked npm and PyPI releases." />
+  <img src="assets/header.svg" width="100%" alt="$ whoami → vishwa · CSE @ NIT Trichy '28 · dev @ Delta Force. Built Faultline: an AI agent that diagnoses Linux failures, a benchmark that verifies its fixes, and a 4B model distilled to fix them. Now building Stillsuit: an eBPF sandbox that catches hijacked npm and PyPI releases." />
 </p>
 
 ```go
@@ -33,7 +33,7 @@ func (e Engineer) Status() string { return "shipping" }
 
 | project | what it does | stack |
 |---|---|---|
-| [**Faultline**](https://github.com/Vishwa173/Faultline) | AI agent that diagnoses broken Linux systems with sandboxed, read-only tools; a benchmark of generated faults graded by the system's own health checks; and Qwen3.5-4B trained on it with SFT and GRPO | `Python` `Podman` `TRL` |
+| [**Faultline**](https://github.com/Vishwa173/Faultline) | AI agent that diagnoses broken Linux systems with sandboxed, read-only tools; a benchmark of generated faults that grades the agent by applying its fix and running health checks; and Faultline-4B, Qwen3.5-4B distilled from a 35B teacher, which doubles verified fixes (19% → 38%). GRPO was built and run too, and gave no measurable gain in 20 steps | `Python` `Podman` `PyTorch` `llama.cpp` |
 | [**Hybrid Search Engine**](https://github.com/Vishwa173/Enterprise-SearchEngine) | Dense (FAISS) + sparse (BM25) retrieval fused with RRF, reranked by a CrossEncoder | `Python` `FAISS` |
 
 ### `$ ls ~/projects/security`
