@@ -33,7 +33,7 @@ func (e Engineer) Status() string { return "shipping" }
 
 | project | what it does | stack |
 |---|---|---|
-| [**Faultline**](https://github.com/Vishwa173/Faultline) | AI agent that diagnoses broken Linux systems with sandboxed, read-only tools; a benchmark of generated faults that grades the agent by applying its fix and running health checks; and Faultline-4B, Qwen3.5-4B distilled from a 35B teacher, which doubles verified fixes (19% → 38%). GRPO was built and run too, and gave no measurable gain in 20 steps | `Python` `Podman` `PyTorch` `llama.cpp` |
+| [**Faultline**](https://github.com/Vishwa173/Faultline) | AI agent that diagnoses broken Linux systems with sandboxed, read-only tools; a benchmark of generated faults that grades the agent by applying its fix and running health checks; and Faultline-4B, Qwen3.5-4B distilled from a 35B teacher, which doubles verified fixes (19% → 38%) | `Python` `Podman` `PyTorch` `llama.cpp` |
 | [**Hybrid Search Engine**](https://github.com/Vishwa173/Enterprise-SearchEngine) | Dense (FAISS) + sparse (BM25) retrieval fused with RRF, reranked by a CrossEncoder | `Python` `FAISS` |
 
 ### `$ ls ~/projects/security`
